@@ -22,4 +22,4 @@ Building custom components in JUI is very easy and will instantly allow your com
 ```components``` is a space for a pointer to whatever contents your component will contain.
 
 # Implementation
-When drawing your component the menu will invoke the draw_func with the rectangle of where the component should be drawn. Your component does not need to draw the style as this will be done by the menu.
+When drawing your component the menu will invoke the draw_func with the rectangle of where the component should be drawn. Your component does not need to draw the style as this will be done by the menu however if it is a container component it will need to draw the child component's style.
