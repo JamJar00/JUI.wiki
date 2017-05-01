@@ -4,11 +4,11 @@ Welcome to the JUI wiki!
 * [[Initialisation|initialisation]]
 
 # Menus
-* [[Icon Menu|icon_menu]]
-* [[List View|list_view]]
-* [[Grid View|grid_view]]
+* [[Icon Menu|icon menu]]
+* [[List View|list view]]
+* [[Grid View|grid view]]
 
 # Components
-* [[Text Component|text_component]]
-* [[Button Component|button_component]]
-* [[Image Component|image_component]]
+* [[Text Component|text component]]
+* [[Button Component|button component]]
+* [[Image Component|image component]]
