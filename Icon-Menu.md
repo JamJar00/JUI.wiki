@@ -19,7 +19,7 @@ To add an Icon Menu add
 
 ```iconmenu_draw``` clears and draws the menu on the screen, if you need to redraw at any point then you can just call this again.
 
-```iconmenu_select``` moves the selection cursor to the position specified, if you don't call this the curson will not be show until the user moves the selection.
+```iconmenu_select``` moves the selection cursor to the position specified, if you don't call this the cursor will not be show until the user moves the selection.
 
 ```iconmenu_scroll``` moves the selection cursor by a specified amount forward (positive values) or backward (negative values).
 
