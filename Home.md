@@ -9,6 +9,13 @@ Welcome to the JUI wiki!
 * [[Grid View|grid view]]
 
 # Components
+## Base Components
 * [[Text Component|text component]]
-* [[Button Component|button component]]
 * [[Image Component|image component]]
+
+## Container Components
+* [[Button Component|button component]]
+
+# Advanced
+* [[Styles|styles]]
+* [[Custom Components|custom components]]
